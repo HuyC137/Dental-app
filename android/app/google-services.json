@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1025681739814",
+    "project_id": "dental-appointment-app-549a8",
+    "storage_bucket": "dental-appointment-app-549a8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1025681739814:android:d2e4604306fcd45c4396e7",
+        "android_client_info": {
+          "package_name": "com.example.dental_appointment_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJqO8df9aSwjGial_zN605zj1h2ZtGiE0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

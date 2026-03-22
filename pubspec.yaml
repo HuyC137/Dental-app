@@ -1,0 +1,37 @@
+name: dental_appointment_app
+description: "Ứng dụng đặt lịch khám nha khoa - Đồ án CMP177"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.10.4 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.0          # Quản lý trạng thái          # Lưu trữ cục bộ SQLite 
+  path: ^1.8.3
+  dio: ^5.3.0               # Gọi REST API & xử lý lỗi/timeout 
+  flutter_local_notifications: ^17.0.0 # Thông báo nhắc lịch [cite: 57]
+  local_auth: ^2.1.6        # Bảo mật vân tay/FaceID [cite: 51]
+  intl: ^0.18.1
+  crypto: ^3.0.3
+  firebase_core: ^4.3.0
+  timezone: ^0.9.2
+  permission_handler: ^11.0.0
+  fl_chart: ^0.66.0
+  cloud_firestore: ^6.1.1
+  firebase_storage: ^13.0.5
+  image_picker: ^1.2.1
+  shared_preferences: ^2.5.4
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Thêm phần assets nếu bạn có sử dụng hình ảnh (logo, icon bác sĩ)
+  # assets:
+  #   - assets/images/
